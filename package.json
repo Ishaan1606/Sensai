@@ -7,7 +7,6 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
-    "postinstall":"prisma generative"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.34.5",
